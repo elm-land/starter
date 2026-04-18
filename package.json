@@ -1,0 +1,17 @@
+{
+  "name": "@elm-land/starter",
+  "private": true,
+  "version": "1.0.0-rc.2",
+  "type": "module",
+  "scripts": {
+    "start": "npm install && npm run build",
+    "dev": "elm-land server",
+    "build": "elm-land build"
+  },
+  "devDependencies": {
+    "elm-land": "file:elm-land-1.0.0-rc.2.tgz",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.8",
+    "vite-plugin-elm-watch": "^1.4.4"
+  }
+}
