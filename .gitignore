@@ -1,6 +1,6 @@
 /node_modules
 /elm-stuff
 /dist
-/.elm-land
-
+/.elm-land/src
+/package-lock.json
 .DS_Store
