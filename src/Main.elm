@@ -1,4 +1,4 @@
-module Main exposing (main, toMeta)
+module Main exposing (main)
 
 import App.Cmd exposing (Cmd)
 import App.Event exposing (Event)
@@ -8,28 +8,11 @@ import ElmLand.Build
 import ElmLand.Cmd
 import ElmLand.Meta as Meta exposing (Meta)
 import ElmLand.Sub
-import Json.Decode as Json
 import Platform.Cmd
 import Platform.Sub
 import Program exposing (Msg, Program)
 import Shared
 import Url exposing (Url)
-
-
-toMeta : ElmLand.Build.Context -> Meta
-toMeta { env, now } =
-    Meta.html [ Meta.lang "en" ]
-        [ Meta.meta [ Meta.charset "UTF-8" ]
-        , Meta.meta
-            [ Meta.name "viewport"
-            , Meta.content "width=device-width, initial-scale=1"
-            ]
-        , Meta.title "Elm Online"
-        , Meta.meta
-            [ Meta.name "description"
-            , Meta.content "Create and share Elm projects in the browser"
-            ]
-        ]
 
 
 main : Program
@@ -38,6 +21,7 @@ main =
         { toPlatformCmd = toPlatformCmd
         , toPlatformSub = toPlatformSub
         , onUrlChangedEvent = App.Event.UrlChanged
+        , onNavigationEvent = App.Event.Navigation
         }
 
 

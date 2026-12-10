@@ -6,8 +6,8 @@ export default defineConfig({
   plugins: [
     elm(),
     elmLand({
-      router: 'file-based',
-      output: 'spa'
+      router: 'markdown',
+      output: 'mpa'
     })
   ]
 })
